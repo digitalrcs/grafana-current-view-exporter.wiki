@@ -1,6 +1,25 @@
 # Grafana catalog and signing
 
-The project requests the free **Community** classification. It is Apache-2.0, public, free and open source, testable without external services, and contains no telemetry.
+The project has been approved for **Community** signing. It is Apache-2.0, public, free and open source, testable without external services, and contains no telemetry. Signing and successful automated validation do not themselves constitute catalog approval.
+
+## PDF release: v1.3.0
+
+- [Release](https://github.com/digitalrcs/grafana-current-view-exporter/releases/tag/v1.3.0)
+- [Plugin ZIP](https://github.com/digitalrcs/grafana-current-view-exporter/releases/download/v1.3.0/digitalrcs-currentviewexporter-app-1.3.0.zip)
+- [SHA1 file](https://github.com/digitalrcs/grafana-current-view-exporter/releases/download/v1.3.0/digitalrcs-currentviewexporter-app-1.3.0.zip.sha1)
+- [Tagged source](https://github.com/digitalrcs/grafana-current-view-exporter/tree/v1.3.0)
+
+This version adds image-based, landscape A4 PDF downloads alongside PNG. Both formats reuse the same frozen capture. Use the checksum file's hash value in Grafana's SHA1 field, and confirm the release validator passed before submitting. See the [submission guide](https://github.com/digitalrcs/grafana-current-view-exporter/blob/v1.3.0/docs/CATALOG_SUBMISSION.md) for PDF and tall-dashboard reviewer checks.
+
+### Verified v1.3.0 artifact
+
+- SHA1: `455a2a40eb89b92f2b3d5566ebd91cc96f07d09e` (verified from an unauthenticated public download).
+- SHA256: `6e0e7d01b3e66cc1598804c3161dbba58fcd3f0e5ea41335f95b4f9488eb0dc9`.
+- Community-signed by `digitalrcs`; all 21 manifest file hashes match. Grafana 12.4.0 loaded the exact archive with a valid Community signature and no unsigned-plugin override.
+- GitHub build provenance verifies for tag `v1.3.0` and source commit `98e0c7ff55cd36197ea1db9c83b037010bd2d2f9`.
+- [CI](https://github.com/digitalrcs/grafana-current-view-exporter/actions/runs/42101115533) passed: 37 unit tests and browser checks across seven Grafana versions, including exact 12.4.0 and 13.3.0.
+- The [official published-release validator](https://github.com/digitalrcs/grafana-current-view-exporter/actions/runs/42103019333) passed against the public ZIP, checksum, tagged source, and provenance. The [frontend-only configuration](https://github.com/digitalrcs/grafana-current-view-exporter/blob/v1.3.0/validator-frontend.yaml) retains the documented Go-only gosec exception; all other analyzers remain enabled.
+- Updating the Grafana portal submission is a separate action; these checks do not claim catalog approval.
 
 ## Update the existing submission
 
