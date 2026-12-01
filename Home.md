@@ -26,3 +26,9 @@ Dashboard capture and image composition run in the browser. The plugin has no ba
 Plugin ID: `digitalrcs-currentviewexporter-app`  
 License: Apache-2.0  
 Source: <https://github.com/digitalrcs/grafana-current-view-exporter>
+
+## Versioned documentation
+
+The [multi-page user guide](https://github.com/digitalrcs/grafana-current-view-exporter/tree/docs/multi-page-documentation/catalog-docs) covers setup, supported workflows, options, and troubleshooting. These development-branch pages will ship with the next release that includes the documentation integration.
+
+The Grafana catalog Documentation tab requires a new plugin release containing these pages and Grafana approval; a GitHub documentation update alone does not update the catalog.

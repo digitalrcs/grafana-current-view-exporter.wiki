@@ -9,3 +9,4 @@
 - [Development](Development-and-Testing)
 - [Catalog and signing](Grafana-Catalog-and-Signing)
 - [Troubleshooting](Troubleshooting)
+- [Versioned user guide](https://github.com/digitalrcs/grafana-current-view-exporter/tree/docs/multi-page-documentation/catalog-docs)
